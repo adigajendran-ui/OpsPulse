@@ -47,8 +47,6 @@ The project demonstrates full-stack development, REST API design, database persi
 
 ### 1. Clone the repository
 
-Replace the example repository URL with your actual GitHub repository URL.
-
 ```bash
 git clone https://github.com/YOUR_USERNAME/OpsPulse.git
 cd OpsPulse
