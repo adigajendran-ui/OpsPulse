@@ -48,7 +48,7 @@ The project demonstrates full-stack development, REST API design, database persi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/OpsPulse.git
+git clone https://github.com/adigajendran-ui/OpsPulse.git
 cd OpsPulse
 ```
 
