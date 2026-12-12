@@ -212,7 +212,6 @@ Do not expose the development server directly to the public internet.
 - Rate limits and concurrency controls
 - Historical uptime reports
 - Database retention and cleanup policies
-- GitHub Actions continuous integration
 - Production deployment with independent monitoring
 
 ## Learning Goals
