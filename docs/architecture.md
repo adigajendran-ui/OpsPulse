@@ -274,5 +274,5 @@ Potential extensions include:
 - Concurrency and rate limiting
 - Historical uptime reports
 - Database migrations and retention policies
-- GitHub Actions automated testing
+- Enforce a minimum test-coverage threshold in the existing GitHub Actions workflow; coverage is currently reported but not gated.
 - Production deployment and monitoring
