@@ -177,10 +177,11 @@ A check performs the following operations:
 
 HTTP status codes from 200 through 399 count as reachable. Other responses are recorded as unsuccessful checks.
 
-The uptime percentage is based on recorded checks in the preceding 24 hours:
+The displayed percentage is calculated from recorded checks in the
+selected period:
 
 ```text
-Uptime = successful checks / total recorded checks * 100
+Check success rate = successful checks / total recorded checks * 100
 ```
 
 If there are no checks for the period, uptime is unavailable rather than zero.
