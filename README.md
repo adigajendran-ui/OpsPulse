@@ -144,19 +144,20 @@ Use `/docs` to explore and test API endpoints interactively.
 
 ```text
 OpsPulse/
-├── main.py
-├── test_main.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── opspulse.db
+├── .github/
+│   └── workflows/
+│       └── tests.yml
 ├── docs/
 │   └── architecture.md
 ├── static/
+│   ├── app.js
 │   ├── index.html
-│   ├── styles.css
-│   └── app.js
-└── .venv/
+│   └── styles.css
+├── main.py
+├── test_main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
 `opspulse.db` and `.venv/` are local artifacts. They should not be committed to the repository.
