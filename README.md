@@ -38,7 +38,7 @@ The project demonstrates full-stack development, REST API design, database persi
 
 ## Requirements
 
-- Python 3.12 or newer is recommended.
+- Python 3.12 or Python 3.13 (the versions tested in GitHub Actions).
 - Visual Studio Code or another code editor.
 - Git for source control.
 - An internet connection for real checks against public websites.
