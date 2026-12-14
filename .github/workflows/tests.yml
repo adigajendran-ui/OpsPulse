@@ -43,7 +43,7 @@ jobs:
 
       - name: Lint backend code
         run: |
-          python -m ruff check main.py
+          python -m ruff check main.py test_main.py
 
       - name: Run tests and generate coverage report
         run: |
