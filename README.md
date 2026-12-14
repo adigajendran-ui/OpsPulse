@@ -1,4 +1,3 @@
-
 # OpsPulse
 
 **A local-first website uptime monitoring and performance dashboard built with Python, FastAPI, SQLite, and JavaScript.**
