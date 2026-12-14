@@ -1,5 +1,7 @@
 # OpsPulse
 
+[![Tests](https://github.com/adigajendran-ui/OpsPulse/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/adigajendran-ui/OpsPulse/actions/workflows/tests.yml)
+
 **A local-first website uptime monitoring and performance dashboard built with Python, FastAPI, SQLite, and JavaScript.**
 
 OpsPulse lets developers monitor public websites, measure response times, review historical check results, and inspect availability from a dashboard.
@@ -108,6 +110,14 @@ With the virtual environment activated, run:
 python -m pytest -v
 ```
 
+To generate a local statement-coverage report, run:
+
+```bash
+python -m pytest --cov=main --cov-report=term-missing
+```
+
+The coverage command reports measured coverage. It does not change the current CI policy: `main` does not yet enforce a minimum threshold.
+
 The tests use a temporary database and mocked website responses to keep test results repeatable and avoid modifying the normal local monitoring database.
 
 The suite covers:
@@ -122,6 +132,12 @@ The suite covers:
 - Rejection of unsupported ports
 - Rejection of mixed public/private DNS results
 - Verification that outbound requests use the IP returned by validation
+
+## Continuous Integration
+
+GitHub Actions runs the automated test suite and Ruff checks for Python 3.12 and Python 3.13. The current `main` workflow generates coverage reports but does not enforce a minimum coverage threshold.
+
+The badge at the top of this README links to the workflow results. A passing workflow confirms that the configured checks succeeded; it does not guarantee that every possible issue has been ruled out.
 
 ## API Overview
 
