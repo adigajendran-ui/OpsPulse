@@ -16,8 +16,8 @@ import asyncio
 import http.client
 import socket
 
-import pytest
 from fastapi.testclient import TestClient
+import pytest
 
 import main as main_module
 
