@@ -21,7 +21,6 @@ from fastapi.testclient import TestClient
 
 import main as main_module
 
-
 # ============================================================
 # Fixtures and test helpers
 # ============================================================
